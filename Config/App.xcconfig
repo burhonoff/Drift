@@ -1,0 +1,19 @@
+// Имя, идентификатор и версия приложения задаются только здесь.
+PRODUCT_NAME = Drift
+PRODUCT_BUNDLE_IDENTIFIER = app.drift.Drift
+MARKETING_VERSION = 1.1.0
+CURRENT_PROJECT_VERSION = 1
+
+MACOSX_DEPLOYMENT_TARGET = 14.0
+SWIFT_VERSION = 6.0
+
+// Распространение вне App Store: без песочницы, с Hardened Runtime.
+ENABLE_APP_SANDBOX = NO
+ENABLE_HARDENED_RUNTIME = YES
+
+// Локальная подпись без аккаунта разработчика. Для раздачи нужен Developer ID.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+
+// Отладочное право get-task-allow в готовой сборке мешает нотаризации.
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS[config=Release] = NO
