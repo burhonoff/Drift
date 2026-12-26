@@ -98,3 +98,7 @@ SIGN_IDENTITY="Developer ID Application: Имя (TEAMID)" NOTARY_PROFILE=drift s
 | `DriftKit/Sources/DriftStorage` | База SQLite |
 | `DriftKit/Sources/DriftEngine` | Учёт раз в секунду и правила уведомлений |
 | `DriftKit/Tests` | Юнит-тесты и сохранённый вывод `nettop` |
+
+## Лицензия
+
+[MIT](LICENSE)
